@@ -1,0 +1,166 @@
+/* Reset simples */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8fa;
+    color: #333;
+    line-height: 1.5;
+    min-height: 100vh;
+}
+
+header {
+    background: #00d2ff;
+    padding: 1rem;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.8rem;
+}
+
+main {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="url"],
+select,
+textarea {
+    width: 100%;
+    padding: 0.7rem;
+    font-size: 1rem;
+    margin: 0.5rem 0 1rem 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    resize: vertical;
+}
+
+button {
+    cursor: pointer;
+    background: #00d2ff;
+    border: none;
+    padding: 0.7rem 1.2rem;
+    color: white;
+    border-radius: 6px;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background: #00a7cc;
+}
+
+/* Lista de taxados */
+.taxado {
+    background: white;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    box-shadow: 0 2px 6px rgb(0 0 0 / 0.1);
+}
+
+.taxado img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.taxado-info {
+    flex: 1;
+}
+
+.taxado-info h3 {
+    margin-bottom: 0.3rem;
+}
+
+.taxado-info .caso {
+    font-weight: bold;
+    color: #0077cc;
+}
+
+.provas {
+    margin-top: 0.5rem;
+}
+
+.provas img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-right: 0.5rem;
+}
+
+/* Stats contadores na home */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 2rem;
+}
+
+.stat-box {
+    background: #e0f7ff;
+    border-radius: 8px;
+    padding: 1rem 2rem;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+/* Barra de pesquisa */
+#search {
+    width: 100%;
+    padding: 0.7rem;
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* Formulário admin adicionar taxado */
+form label {
+    font-weight: 600;
+}
+
+form textarea {
+    min-height: 80px;
+}
+
+/* Container do formulário no admin */
+#form-add {
+    background: white;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Flex botão remover */
+.taxado-admin {
+    justify-content: space-between;
+}
+
+/* Mensagem de erro ou info */
+.message {
+    background: #ffcccc;
+    color: #cc0000;
+    padding: 0.8rem 1rem;
+    border-radius: 6px;
+    margin-bottom: 1rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}

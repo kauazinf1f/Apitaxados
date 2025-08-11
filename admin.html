@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Astra Admins</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header id="header-title">Login Astra Admin</header>
+
+<main>
+  <div id="login-container">
+    <form id="login-form">
+      <label for="username">Usuário</label>
+      <input type="text" id="username" required />
+      
+      <label for="password">Senha</label>
+      <input type="password" id="password" required />
+      
+      <button type="submit">Entrar</button>
+    </form>
+    <div id="login-error" class="message" style="display:none;"></div>
+  </div>
+
+  <div id="admin-panel" style="display:none;">
+    <input type="text" id="search-admin" placeholder="Pesquisar taxados pelo nome..." />
+
+    <button id="btn-add-taxado">Adicionar Taxado</button>
+
+    <div id="form-add" style="display:none;">
+      <h3>Adicionar Taxado</h3>
+      <form id="add-taxado-form">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" required />
+
+        <label for="foto">URL da Foto</label>
+        <input type="url" id="foto" required />
+
+        <label for="caso">Caso</label>
+        <select id="caso" required>
+          <option value="análise">Análise</option>
+          <option value="confirmado">Confirmado</option>
+        </select>
+
+        <label for="descricao">Descrição</label>
+        <textarea id="descricao" required></textarea>
+
+        <label for="provas">URLs das Provas (separe por vírgula)</label>
+        <textarea id="provas" placeholder="https://exemplo.com/prova1.jpg, https://exemplo.com/prova2.jpg"></textarea>
+
+        <button type="submit">Salvar Taxado</button>
+        <button type="button" id="cancel-add">Cancelar</button>
+      </form>
+    </div>
+
+    <div id="lista-taxados-admin"></div>
+  </div>
+</main>
+
+<script src="main.js"></script>
+
+</body>
+</html>
